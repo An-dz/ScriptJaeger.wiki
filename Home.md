@@ -1,4 +1,4 @@
-__Der ScriptJäger - die Erweiterung für der Jägermeister!__
+__Der ScriptJäger - die Erweiterung für den Jägermeister!__
 
 Sites can include JavaScript programs that improve the user interactive experience on them, in today's internet JavaScript is a key part on many sites to offer a good service and experience. Unfortunately JavaScript is also being abused and fully blocking JavaScript is not ideal as many pages simply stop working and all your extensions on the page as well.
 
