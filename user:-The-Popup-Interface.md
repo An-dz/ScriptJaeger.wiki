@@ -1,0 +1,53 @@
+Here's an explanation of the user interface and how to use ScriptJäger. It's a fast read and will tell everything.
+
+# Scope
+The first line is where you define the scope to apply the rules. There are four scope options to choose.
+
+### Global
+Affect all and any pages you access no matter the domain
+
+### Domain
+Affect any page under that top domain, including its subdomains.
+
+### Site
+Affect any page under that subdomain, which is eveything between `://` and the first `/`.
+
+For example, setting a rule under _www_.simutrans.com will affect only pages under _www_.simutrans.com, but not under _forum_.simutrans.com. It will also not affect pages under ://simutrans.com.
+
+### Page
+Only affects that specific page.
+
+It ignores any query, ScriptJäger consider `page.php?p=1 == page.php?p=2`
+
+# Policy
+The second line is the policy, it defines the rules that will choose which scripts will be loaded. Clicking on any rule here will save for the selected scope.
+
+### Block All
+Blocks everything except inline scripts. An option to block all scripts is on the roadmap.
+
+### Filtered
+Allows scripts coming from the same top domain (eg. github.com) and those that are whitelisted globally or on a lower scope that matches.
+
+### Relaxed
+Allows the same thing as Filtered but also allows scripts following these rules:
+* Comes from google.com
+* Comes from googlecode.com
+* Comes from gstatic.com
+* Has api, apis or code in the end of the subdomain
+* Has apis, cdn or img in the domain
+
+This option will be able to block almost all _bad_ scripts without breaking the page.
+
+### Allow All
+This policy will simply skip any checks, everything will be allowed.
+
+# Scripts
+Below the first two lines all scripts in the page will be listed, those that were loaded will have a checkmark, those that were blocked won't show a checkmark.
+
+The text inside will show the domain the scripts or frames were loaded.
+
+Clicking on both areas will toggle the rule, whitelisting or blocklisting for the scope and policy that are currently selected.
+
+On the right side it shows the number of scripts that were allowed or blocked for that domain.
+
+Clicking on the number will open the list of scripts and frames with their names, hovering on the text will show the full address and clicking on it will open this address.
