@@ -20,15 +20,15 @@ Only affects that specific page.
 It ignores any query, ScriptJäger consider `page.php?p=1 == page.php?p=2`
 
 # Policy
-The second line is the policy, it defines the rules that will choose which scripts will be loaded. Clicking on any rule here will save for the selected scope.
+The second line is the policy, it defines the rules that will choose which scripts will be loaded. Clicking on any rule here will save for the selected scope. The current applied policy will be reflected on the icon, the hat will change its colour according to the policy.
 
-### Block All
+### ![](https://github.com/An-dz/ScriptJaeger/blob/master/images/blockall19.png?raw=true) Block All
 Blocks everything except inline scripts. An option to block all scripts is on the roadmap.
 
-### Filtered
+### ![](https://github.com/An-dz/ScriptJaeger/blob/master/images/filtered19.png?raw=true) Filtered
 Allows scripts coming from the same top domain (eg. github.com) and those that are whitelisted globally or on a lower scope that matches.
 
-### Relaxed
+### ![](https://github.com/An-dz/ScriptJaeger/blob/master/images/relaxed19.png?raw=true) Relaxed
 Allows the same thing as Filtered but also allows scripts following these rules:
 * Comes from google.com
 * Comes from googlecode.com
@@ -38,7 +38,7 @@ Allows the same thing as Filtered but also allows scripts following these rules:
 
 This option will be able to block almost all _bad_ scripts without breaking the page.
 
-### Allow All
+### ![](https://github.com/An-dz/ScriptJaeger/blob/master/images/allowall19.png?raw=true) Allow All
 This policy will simply skip any checks, everything will be allowed.
 
 # Scripts
