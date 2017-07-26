@@ -26,7 +26,7 @@ The policy object holds the main preferences. In root level it contains the foll
 - private (required)
   - Type: integer
   - Description: Defines the global policy rule in Private/Incognito browsing
-- domains
+- domains (required)
   - Type: array of JSON objects
   - Description: Contains domain rules
 
@@ -47,7 +47,7 @@ Inside **domains** you have:
   - Type: array of JSON objects
   - Description: Contains sub-domain information
 
-At least one of the _optional_ keys must be defined. *rule* and *rules* are mutually necessary, if one is defined the other has to be as well.
+At least one of the _optional_ keys must be defined.
 
 ## sites
 Inside **sites** you have:
@@ -66,7 +66,7 @@ Inside **sites** you have:
   - Type: array of JSON objects
   - Description: Contains pages information
 
-At least one of the _optional_ keys must be defined. *rule* and *rules* are mutually necessary, if one is defined the other has to be as well.
+At least one of the _optional_ keys must be defined.
 
 ## pages
 Inside **pages** you have:
@@ -75,12 +75,14 @@ Inside **pages** you have:
   - Type: string
   - Description: Webpage name, directory + file name - query
   - Examples: "/maps", "/sports/index.html", "/"
-- rule (required)
+- rule (optional)
   - Type: integer
   - Description: Defines a policy rule for that webpage
 - rules (optional)
   - Type: [blackwhitelist](#blackwhitelist) object
   - Description: Blackwhitelist only for that webpage
+
+At least one of the _optional_ keys must be defined.
 
 # blackwhitelist
 This objects holds a blacklist merged with a whitelist, one *rule* key defines if it's whitelisted or blacklisted.
@@ -88,7 +90,7 @@ This objects holds a blacklist merged with a whitelist, one *rule* key defines i
 The root key is called *domains* and holds an array of other objects.
 
 ## domains
-The keys for each of the child objects of **domains** array are:
+The keys for each of the child objects of the **domains** array are:
 
 - name (required)
   - Type: string
