@@ -33,8 +33,10 @@ Allows the same thing as Filtered but also allows scripts following these rules:
 * Comes from google.com
 * Comes from googlecode.com
 * Comes from gstatic.com
-* Has api, apis or code in the end of the subdomain
+* Has api, apis or code at the end of the subdomain
 * Has apis, cdn or img in the domain
+* the domain name of the script contains the page domain name
+* the domain name of the script contains a part of the page domain name
 
 This option will be able to block almost all _bad_ scripts without breaking the page.
 
