@@ -1,8 +1,8 @@
 __Der ScriptJäger - die Erweiterung für den Jägermeister!__
 
-Sites can include JavaScript programs that improve the user interactive experience on them, in today's internet JavaScript is a key part on many sites to offer a good service and experience. Unfortunately JavaScript is also being abused and fully blocking JavaScript is not ideal as many pages simply stop working and all your extensions on the page as well.
+Sites can include JavaScript programs that improve the user interactive experience on them, in today's internet JavaScript is a key part on many sites to offer a good service and experience. Unfortunately JavaScript is also being abused and fully blocking JavaScript is not ideal as many pages simply stop working and all your extensions on the page as well. The same is happening with frames and websocket connections.
 
-ScriptJäger gives the user the power to control which scripts are loaded by the website.
+ScriptJäger gives the user the power to control which scripts, frames and websocket connections are loaded by the website.
 
 ## Inspiration
 ScriptJäger is inspired on the idea of [ScriptWeeder](https://github.com/lemonsqueeze/scriptweeder/wiki) by lemonsqueeze for the [Presto](https://en.wikipedia.org/wiki/Presto_(layout_engine)) based Opera browser.
@@ -16,14 +16,14 @@ Later, the founder of Opera, Jon von Tetzchner, decided to come back to the brow
 This project is a way to restore this user control into Vivaldi and so has many similarities with ScriptWeeder.
 
 ## Download
+A 'stable' version of the extension as a CRX file can be downloaded on the [releases](https://github.com/An-dz/ScriptJaeger/releases) page. The extension automatically checks for updates every 24 hours and will notify you of updates, if you cancel the notification a new one will be shown in the next 24 hours. The update check will send a normal GET request to GitHub to download the latest manifest file here, no other information is sent.
+
 This extension is not available on Chrome Web Store, if it ever become available on it this notice will be removed and a link to the store will be added. There are two reasons for this:
 
 * You must pay a fee to be there  
 Yes, I must pay to help them make their browser more popular
 * This fee is their verification method  
 Yes, you pay and you are verified, how does this protect the user?
-
-For the current moment this extension is still not enough stable for distribution. It's on the roadmap to offer the compiled extension as CRX through GitHub and for the extension to check for updates and at least notify of new updates.
 
 ## Vivaldi
 ScriptJäger is tested only under the [Vivaldi browser](https://vivaldi.com/) and may not work on other Chromium browsers, including Chromium itself. No matter which browser you are using remember to include this info when reporting a bug.
