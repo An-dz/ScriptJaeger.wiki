@@ -43,6 +43,13 @@ This option will be able to block almost all _bad_ scripts without breaking the 
 ### ![](https://github.com/An-dz/ScriptJaeger/blob/master/images/allowall19.png?raw=true) Allow All
 This policy will simply skip any checks, everything will be allowed.
 
+### Allow Once
+This last button will enable the Allow All policy only in the current tab and temporarily, without saving this policy in your settings. The tab will auto reload once you click this button.
+
+Allow Once will stay turned on while you navigate the same site (domain and sub-domain the same). It will turn off if you navigate to another site, if you close the tab or if you click it again to turn off.
+
+Remember that when you load the scripts they will be cached. When you turn off _Allow Once_ reloading will force reload to bypass the memory cache. But if you navigate away without turning _Allow Once_ off the cache will continue to work and the scripts might be loaded from the memory cache bypassing ScriptJäger. Either close all tabs from this site to remove the memory cache or Use private browsing if you want to load the scripts without saving them into your cache at all.
+
 # Scripts
 Below the first two lines all scripts in the page will be listed, those that were loaded will have a checkmark, those that were blocked won't show a checkmark.
 
