@@ -4,20 +4,26 @@ Here's an explanation of the user interface and how to use ScriptJäger. It's a 
 The first line is where you define the scope to apply the rules. There are four scope options to choose.
 
 ### Global
-Affect all and any pages you access no matter the domain
+Affect all and any pages you access no matter the domain.
 
 ### Domain
-Affect any page under that top domain, including its subdomains.
+Affect any page under that top domain, including its sub-domains.
+
+**Example**
+
+Saving a domain rule under play._google.com_, will save a rule for _google.com_ and all its sub-domains, like maps._google.com_ or mail._google.com_.
 
 ### Site
-Affect any page under that subdomain, which is eveything between `://` and the first `/`.
+Affect all pages under that sub-domain.
 
-For example, setting a rule under _www_.simutrans.com will affect only pages under _www_.simutrans.com, but not under _forum_.simutrans.com. It will also not affect pages under ://simutrans.com.
+**Example**
+
+Setting a rule under _www_.simutrans.com will affect only pages under _www_.simutrans.com, but not under _forum_.simutrans.com. It will also not affect pages under ://simutrans.com.
 
 ### Page
 Only affects that specific page.
 
-It ignores any query, ScriptJäger consider `page.php?p=1 == page.php?p=2`
+It ignores any query, ScriptJäger consider `page.php?p=1` and `page.php?p=2` as the same page.
 
 # Policy
 The second line is the policy, it defines the rules that will choose which scripts will be loaded. Clicking on any rule here will save for the selected scope. The current applied policy will be reflected on the icon, the hat will change its colour according to the policy.
