@@ -29,7 +29,7 @@ It ignores any query, ScriptJäger consider `page.php?p=1` and `page.php?p=2` as
 The second line is the policy, it defines the rules that will choose which scripts will be loaded. Clicking on any rule here will save for the selected scope. The current applied policy will be reflected on the icon, the hat will change its colour according to the policy.
 
 ### ![](https://github.com/An-dz/ScriptJaeger/blob/master/images/blockall19.png?raw=true) Block All
-Blocks everything except inline scripts. An option to block all scripts is on the roadmap.
+Blocks everything except inline scripts. So far have not found a way to block inline scripts without either disabling javascript and so losing extensions, or blocking selectively on request.
 
 ### ![](https://github.com/An-dz/ScriptJaeger/blob/master/images/filtered19.png?raw=true) Filtered
 Allows scripts coming from the same top domain (eg. github.com) and those that are whitelisted globally or on a lower scope that matches.
