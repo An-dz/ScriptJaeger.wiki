@@ -18,7 +18,7 @@ This project is a way to restore this user control into Vivaldi and so has many 
 ## Download
 A 'stable' version of the extension as a CRX file can be downloaded on the [releases](https://github.com/An-dz/ScriptJaeger/releases) page. The extension automatically checks for updates every 24 hours and will notify you of updates, if you cancel the notification a new one will be shown in the next 24 hours. The update check will send a normal GET request to GitHub to download the latest manifest file here, no other information is sent.
 
-This extension is not available on Chrome Web Store, if it ever become available on it this notice will be removed and a link to the store will be added. There are two reasons for this:
+This extension is not available on the Chrome Web Store, if it ever becomes available on it this notice will be removed and a link to the store will be added. There are two reasons for this:
 
 * You must pay a fee to be there  
 Yes, I must pay to help them make their browser more popular
