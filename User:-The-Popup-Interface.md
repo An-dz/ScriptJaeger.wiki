@@ -36,13 +36,12 @@ Allows scripts coming from the same top domain (eg. github.com) and those that a
 
 ### ![](https://github.com/An-dz/ScriptJaeger/blob/master/images/relaxed19.png?raw=true) Relaxed
 Allows the same thing as Filtered but also allows scripts following these rules:
-* Comes from google.com
-* Comes from googlecode.com
-* Comes from gstatic.com
-* Has api, apis or code at the end of the subdomain
-* Has apis, cdn or img in the domain
-* the domain name of the script contains the page domain name
-* the domain name of the script contains a part of the page domain name
+* Comes from `google.com`
+* _subdomain_ starts with `code` or contains `login`
+* _domain_ contains `apis`, `cdn`, `img` or `static`
+* All the above is not valid if _subdomain_ is `s` or contains `tag`
+* _domain_ name of the script contains the page domain name
+* _domain_ name of the script contains a part of the page domain name
 
 This option will be able to block almost all _bad_ scripts without breaking the page.
 
